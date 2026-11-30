@@ -1,6 +1,6 @@
 cask "nitsync" do
-  version "1.1.2"
-  sha256 "6b66cfbac986a76de0a3b06c17e56ca5a4dfb46f10ec1a360e662cee1fb7824f"
+  version "1.2.0"
+  sha256 "809b3b49bce2dd800809dc1def7758f15be66291d0c37668f4a44079aecbaa4d"
 
   url "https://github.com/shiinayane/NitSync/releases/download/v#{version}/NitSync-#{version}.zip"
   name "NitSync"
