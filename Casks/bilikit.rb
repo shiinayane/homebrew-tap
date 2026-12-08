@@ -1,6 +1,6 @@
 cask "bilikit" do
-  version "1.10.1,27"
-  sha256 "f490da55e3aca2ae69361c772cc8fc5a1045bf3990c08e91b01e167c8f1b1624"
+  version "1.10.2,28"
+  sha256 "5bec898502de7609433a145d6ee012aa038cda4053bbc393bc9f8871e913231b"
 
   url "https://github.com/shiinayane/BiliKit-Mac/releases/download/v#{version.csv.first}/BiliKit-#{version.csv.first}-#{version.csv.second}-arm64.dmg"
   name "BiliKit"
